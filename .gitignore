@@ -1,0 +1,20 @@
+# Ejecutables
+*.exe
+
+# Archivos generados por Flex y Bison
+lex.yy.c
+parser.tab.c
+parser.tab.h
+
+# Carpeta de build de CMake
+cmake-build-debug/
+cmake-build-release/
+build/
+
+# Archivos objeto
+*.o
+*.obj
+
+# Archivos de IDE
+.idea/
+*.user

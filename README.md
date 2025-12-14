@@ -108,9 +108,9 @@ SeLeCt * fRoM curso;
 
 ---
 
-#### ✅ `test3_valido.txt` - INSERT y DELETE con WHERE
+#### ✅ `test3_valido.txt` - DELETE con WHERE
 ```sql
-INSERT INTO alumnus VALUES 'Juan', 21;
+
 DELETE FROM curso WHERE creditos < 5;
 ```
 **Resultado esperado:** Ambas consultas se procesan correctamente.

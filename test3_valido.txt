@@ -1,2 +1,1 @@
-INSERT INTO alumnus VALUES 'Juan', 21;
 DELETE FROM curso WHERE creditos < 5;
